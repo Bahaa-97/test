@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أصالة | تصاميم فاخرة وملكية للجبس بورد</title>
+  <meta name="description" content="أصالة — معرض أعمال متخصص في تنفيذ سقوف الجبس بورد، الإضاءة المخفية LED، النقوش الملكية، والتصاميم الداخلية الحديثة الفاخرة." />
+  <meta name="keywords" content="أصالة, جبس بورد, ديكور, سقف جبسي, اضاءة ليد, ديكورات داخلية, نقوش ملكية" />
+  <meta property="og:title" content="أصالة | تصاميم فاخرة وملكية" />
+  <meta property="og:description" content="أصالة — متخصصون في تنفيذ سقوف الجبس بورد، الإضاءة المخفية LED، والتصاميم الداخلية الفاخرة." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Amiri:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+        <div class="brand-logo">
+          <svg class="brand-logo-svg" viewBox="0 0 180 52" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="أصالة">
+            <!-- Decorative left ornament -->
+            <g opacity="0.9">
+              <path d="M8 26 L2 20 L8 14" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="2" cy="20" r="1.5" fill="#C9A84C"/>
+              <path d="M14 26 L8 20 L14 14" stroke="#C9A84C" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+            </g>
+            <!-- Main Arabic brand name -->
+            <text x="90" y="32" text-anchor="middle"
+              font-family="Amiri, serif"
+              font-size="26"
+              font-weight="700"
+              letter-spacing="2"
+              fill="url(#brandGrad)">
+              أصالة
+            </text>
+            <!-- Decorative right ornament -->
+            <g opacity="0.9">
+              <path d="M172 26 L178 20 L172 14" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="178" cy="20" r="1.5" fill="#C9A84C"/>
+              <path d="M166 26 L172 20 L166 14" stroke="#C9A84C" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+            </g>
+            <!-- Bottom tagline -->
+            <text x="90" y="46" text-anchor="middle"
+              font-family="Tajawal, sans-serif"
+              font-size="8"
+              font-weight="400"
+              letter-spacing="4"
+              fill="#C9A84C"
+              opacity="0.75">
+              لمسات ملكية فاخرة
+            </text>
+            <!-- Horizontal gold lines -->
+            <line x1="22" y1="37" x2="58" y2="37" stroke="#C9A84C" stroke-width="0.5" opacity="0.4"/>
+            <line x1="122" y1="37" x2="158" y2="37" stroke="#C9A84C" stroke-width="0.5" opacity="0.4"/>
+            <!-- Gradient definition -->
+            <defs>
+              <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#E8C97A"/>
+                <stop offset="50%" stop-color="#C9A84C"/>
+                <stop offset="100%" stop-color="#A67C28"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">الرئيسية</a></li>
+        <li><a href="#about" class="nav-link">من نحن</a></li>
+        <li><a href="#services" class="nav-link">خدماتنا</a></li>
+        <li><a href="#portfolio" class="nav-link">أعمالنا</a></li>
+        <li><a href="#before-after" class="nav-link">قبل وبعد</a></li>
+        <li><a href="#testimonials" class="nav-link">آراء العملاء</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">تواصل معنا</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="القائمة">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="images/hero_bg.png" alt="ديكورات جبس بورد فاخرة" class="hero-img" loading="eager" />
+      <div class="hero-overlay"></div>
+      <div class="hero-particles" id="heroParticles"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">
+        <span>✦</span> تصاميم حصرية وفاخرة <span>✦</span>
+      </div>
+      <h1 class="hero-title reveal-up">
+        ديكورات جبس بورد
+        <span class="hero-title-gold">ولمسات ملكية فاخرة</span>
+      </h1>
+      <p class="hero-desc reveal-up">
+        نحوّل مساحتك إلى تحفة فنية بأيدي خبراء متخصصين في الجبس بورد، الإضاءة المخفية،
+        والنقوش الملكية الفريدة. جودة لا تُضاهى وأسعار تُرضيك.
+      </p>
+      <div class="hero-btns reveal-up">
+        <a href="#portfolio" class="btn btn-gold" id="heroPortfolioBtn">
+          <i class="fas fa-images"></i>
+          مشاهدة الأعمال
+        </a>
+        <a href="https://wa.me/9647813467477?text=أريد الاستفسار عن خدماتكم" class="btn btn-outline-gold" id="heroWhatsappBtn" target="_blank">
+          <i class="fab fa-whatsapp"></i>
+          تواصل واتساب
+        </a>
+      </div>
+      <div class="hero-scroll-indicator">
+        <div class="scroll-mouse">
+          <div class="scroll-wheel"></div>
+        </div>
+        <span>اكتشف المزيد</span>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <span class="hs-num">+500</span>
+        <span class="hs-label">مشروع منجز</span>
+      </div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat">
+        <span class="hs-num">+350</span>
+        <span class="hs-label">عميل سعيد</span>
+      </div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat">
+        <span class="hs-num">15+</span>
+        <span class="hs-label">سنة خبرة</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrapper reveal-right">
+          <div class="about-img-frame">
+            <img src="images/about_team.png" alt="فريق ديكورات الجبس" loading="lazy" />
+          </div>
+          <div class="about-badge-float">
+            <div class="abf-icon"><i class="fas fa-award"></i></div>
+            <div>
+              <strong>15+</strong>
+              <span>سنة من التميز</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-content reveal-left">
+          <div class="section-tag">✦ من نحن</div>
+          <h2 class="section-title">حرفة تتحدث<br /><span class="gold">عن نفسها</span></h2>
+          <p class="about-text">
+            نحن شركة متخصصة في تنفيذ أعمال الجبس بورد والديكورات الداخلية الفاخرة بخبرة تمتد لأكثر من 15 عاماً. نجمع بين الحرفية التقليدية والتصميم المعاصر لنقدم لك مساحات تعكس ذوقك وشخصيتك.
+          </p>
+          <p class="about-text">
+            فريقنا من المهندسين والفنيين المحترفين يعمل بأدق المعايير واحدث التقنيات لضمان جودة عالية وانتهاء في الوقت المحدد مع الحفاظ على أعلى درجات النظافة والاحترافية.
+          </p>
+          <ul class="about-features">
+            <li><i class="fas fa-check-circle"></i> تصاميم حصرية مخصصة لكل عميل</li>
+            <li><i class="fas fa-check-circle"></i> استخدام مواد عالية الجودة فقط</li>
+            <li><i class="fas fa-check-circle"></i> فريق متخصص ومدرب على أعلى المستويات</li>
+            <li><i class="fas fa-check-circle"></i> ضمان شامل على جميع الأعمال</li>
+          </ul>
+          <a href="#contact" class="btn btn-gold">تواصل معنا الآن</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES SECTION ===== -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-tag">✦ خدماتنا</div>
+        <h2 class="section-title">كل ما تحتاجه في<br /><span class="gold">مكان واحد</span></h2>
+        <p class="section-desc">نقدم باقة متكاملة من خدمات الديكور الداخلي بجودة استثنائية وأسلوب فريد</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal-up" id="serviceCard1">
+          <div class="service-icon">
+            <i class="fas fa-layer-group"></i>
+          </div>
+          <div class="service-glow"></div>
+          <h3>سقوف الجبس بورد</h3>
+          <p>تنفيذ سقوف جبسية بأشكال وتصاميم عصرية وكلاسيكية مع أعلى معايير الجودة والدقة في التنفيذ.</p>
+          <div class="service-number">01</div>
+        </div>
+        <div class="service-card reveal-up" id="serviceCard2">
+          <div class="service-icon">
+            <i class="fas fa-lightbulb"></i>
+          </div>
+          <div class="service-glow"></div>
+          <h3>إضاءة LED المخفية</h3>
+          <p>تصميم وتركيب أنظمة الإضاءة المخفية بأحدث تقنيات LED لخلق أجواء ساحرة ومريحة.</p>
+          <div class="service-number">02</div>
+        </div>
+        <div class="service-card reveal-up" id="serviceCard3">
+          <div class="service-icon">
+            <i class="fas fa-couch"></i>
+          </div>
+          <div class="service-glow"></div>
+          <h3>تصاميم داخلية</h3>
+          <p>تصميم وتنفيذ كامل للمساحات الداخلية بأسلوب مودرن فاخر يلبي ذوقك وتطلعاتك.</p>
+          <div class="service-number">03</div>
+        </div>
+        <div class="service-card reveal-up" id="serviceCard4">
+          <div class="service-icon">
+            <i class="fas fa-crown"></i>
+          </div>
+          <div class="service-glow"></div>
+          <h3>نقوش ملكية كلاسيكية</h3>
+          <p>حفر ونقش زخارف عربية وإسلامية وكلاسيكية بأيدي فنانين متخصصين لمسة من التراث والفخامة.</p>
+          <div class="service-number">04</div>
+        </div>
+        <div class="service-card reveal-up" id="serviceCard5">
+          <div class="service-icon">
+            <i class="fas fa-tv"></i>
+          </div>
+          <div class="service-glow"></div>
+          <h3>ديكورات جدار التلفزيون</h3>
+          <p>تصميم وحدات جدار التلفزيون الجبسية الحديثة مع تقنيات الإضاءة والتكامل المعماري.</p>
+          <div class="service-number">05</div>
+        </div>
+        <div class="service-card reveal-up" id="serviceCard6">
+          <div class="service-icon">
+            <i class="fas fa-drafting-compass"></i>
+          </div>
+          <div class="service-glow"></div>
+          <h3>تصميم وتنفيذ متكامل</h3>
+          <p>من الفكرة إلى التنفيذ، نتكفل بكل شيء: التصميم ثلاثي الأبعاد، التنفيذ، والتسليم.</p>
+          <div class="service-number">06</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PORTFOLIO SECTION ===== -->
+  <section class="portfolio" id="portfolio">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-tag">✦ معرض الأعمال</div>
+        <h2 class="section-title">إبداعنا<br /><span class="gold">يتكلم عنا</span></h2>
+        <p class="section-desc">تصفح مجموعة مختارة من أروع أعمالنا في الجبس بورد والديكورات الداخلية</p>
+      </div>
+      <div class="portfolio-filter reveal-up">
+        <button class="filter-btn active" data-filter="all" id="filterAll">الكل</button>
+        <button class="filter-btn" data-filter="ceilings" id="filterCeilings">سقوف مودرن</button>
+        <button class="filter-btn" data-filter="bedroom" id="filterBedroom">غرف نوم</button>
+        <button class="filter-btn" data-filter="led" id="filterLed">إضاءة مخفية</button>
+        <button class="filter-btn" data-filter="royal" id="filterRoyal">نقوش ملكية</button>
+        <button class="filter-btn" data-filter="tv" id="filterTv">ديكورات TV</button>
+      </div>
+      <div class="portfolio-grid" id="portfolioGrid">
+        <div class="portfolio-item" data-category="ceilings" id="portItem1">
+          <img src="images/portfolio_ceiling1.png" alt="سقف جبسي مودرن بإضاءة LED" loading="lazy" />
+          <div class="portfolio-overlay">
+            <div class="portfolio-info">
+              <span class="port-cat">سقوف مودرن</span>
+              <h4>سقف LED عصري</h4>
+              <p>تصميم هندسي مع إضاءة كوف ذهبية</p>
+            </div>
+            <button class="port-zoom" data-index="0" aria-label="تكبير الصورة"><i class="fas fa-expand"></i></button>
+          </div>
+        </div>
+        <div class="portfolio-item tall" data-category="bedroom" id="portItem2">
+          <img src="images/portfolio_bedroom.png" alt="غرفة نوم فاخرة بجبس بورد" loading="lazy" />
+          <div class="portfolio-overlay">
+            <div class="portfolio-info">
+              <span class="port-cat">غرف نوم</span>
+              <h4>غرفة نوم ملكية</h4>
+              <p>بالتفاصيل الذهبية واللمسات الفاخرة</p>
+            </div>
+            <button class="port-zoom" data-index="1" aria-label="تكبير الصورة"><i class="fas fa-expand"></i></button>
+          </div>
+        </div>
+        <div class="portfolio-item" data-category="tv" id="portItem3">
+          <img src="images/portfolio_tv_wall.png" alt="ديكور جدار تلفزيون جبسي" loading="lazy" />
+          <div class="portfolio-overlay">
+            <div class="portfolio-info">
+              <span class="port-cat">ديكورات TV</span>
+              <h4>جدار TV معاصر</h4>
+              <p>تصميم عصري مع إضاءة خلفية</p>
+            </div>
+            <button class="port-zoom" data-index="2" aria-label="تكبير الصورة"><i class="fas fa-expand"></i></button>
+          </div>
+        </div>
+        <div class="portfolio-item wide" data-category="royal" id="portItem4">
+          <img src="images/portfolio_royal.png" alt="نقوش ملكية جبسية" loading="lazy" />
+          <div class="portfolio-overlay">
+            <div class="portfolio-info">
+              <span class="port-cat">نقوش ملكية</span>
+              <h4>زخارف عربية فاخرة</h4>
+              <p>نقوش إسلامية حفر يدوي دقيق</p>
+            </div>
+            <button class="port-zoom" data-index="3" aria-label="تكبير الصورة"><i class="fas fa-expand"></i></button>
+          </div>
+        </div>
+        <div class="portfolio-item" data-category="led" id="portItem5">
+          <img src="images/portfolio_led.png" alt="إضاءة LED مخفية في الجبس" loading="lazy" />
+          <div class="portfolio-overlay">
+            <div class="portfolio-info">
+              <span class="port-cat">إضاءة مخفية</span>
+              <h4>جلسة LED محيطية</h4>
+              <p>إضاءة أمبيانت ساحرة</p>
+            </div>
+            <button class="port-zoom" data-index="4" aria-label="تكبير الصورة"><i class="fas fa-expand"></i></button>
+          </div>
+        </div>
+        <div class="portfolio-item" data-category="ceilings" id="portItem6">
+          <img src="images/portfolio_ceiling2.png" alt="سقف جبسي مجلس عربي" loading="lazy" />
+          <div class="portfolio-overlay">
+            <div class="portfolio-info">
+              <span class="port-cat">سقوف مودرن</span>
+              <h4>سقف مجلس فاخر</h4>
+              <p>تصميم طبقي مع إضاءة ذهبية</p>
+            </div>
+            <button class="port-zoom" data-index="5" aria-label="تكبير الصورة"><i class="fas fa-expand"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BEFORE / AFTER SECTION ===== -->
+  <section class="before-after" id="before-after">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-tag">✦ قبل وبعد</div>
+        <h2 class="section-title">الفرق<br /><span class="gold">يصنعه الاحتراف</span></h2>
+        <p class="section-desc">اكتشف التحول المذهل لمساحاتنا — اسحب المؤشر لترى الفرق بنفسك</p>
+      </div>
+      <div class="comparison-wrapper reveal-up">
+        <div class="comparison-container" id="comparisonContainer">
+          <div class="comparison-before">
+            <img src="images/before_room.png" alt="قبل التنفيذ" loading="lazy" />
+            <div class="comp-label comp-label-before">قبل</div>
+          </div>
+          <div class="comparison-after" id="comparisonAfter">
+            <img src="images/after_room.png" alt="بعد التنفيذ" loading="lazy" />
+            <div class="comp-label comp-label-after">بعد</div>
+          </div>
+          <div class="comparison-slider" id="comparisonSlider">
+            <div class="slider-handle">
+              <i class="fas fa-chevron-right"></i>
+              <i class="fas fa-chevron-left"></i>
+            </div>
+          </div>
+        </div>
+        <p class="comp-hint"><i class="fas fa-arrows-left-right"></i> اسحب للمقارنة</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATISTICS SECTION ===== -->
+  <section class="statistics" id="statistics">
+    <div class="stats-bg-pattern"></div>
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item reveal-up" id="statItem1">
+          <div class="stat-icon"><i class="fas fa-building"></i></div>
+          <div class="stat-number" data-target="500">0</div>
+          <div class="stat-plus">+</div>
+          <div class="stat-label">مشروع منجز</div>
+        </div>
+        <div class="stat-item reveal-up" id="statItem2">
+          <div class="stat-icon"><i class="fas fa-users"></i></div>
+          <div class="stat-number" data-target="350">0</div>
+          <div class="stat-plus">+</div>
+          <div class="stat-label">عميل سعيد</div>
+        </div>
+        <div class="stat-item reveal-up" id="statItem3">
+          <div class="stat-icon"><i class="fas fa-star"></i></div>
+          <div class="stat-number" data-target="15">0</div>
+          <div class="stat-plus">+</div>
+          <div class="stat-label">سنة خبرة</div>
+        </div>
+        <div class="stat-item reveal-up" id="statItem4">
+          <div class="stat-icon"><i class="fas fa-heart"></i></div>
+          <div class="stat-number" data-target="98">0</div>
+          <div class="stat-plus">%</div>
+          <div class="stat-label">نسبة رضا العملاء</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS SECTION ===== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-tag">✦ آراء العملاء</div>
+        <h2 class="section-title">ثقتهم<br /><span class="gold">تُلزمنا بالتميز</span></h2>
+      </div>
+      <div class="testimonials-slider reveal-up" id="testimonialsSlider">
+        <div class="testimonials-track" id="testimonialsTrack">
+          <div class="testimonial-card" id="testimonial1">
+            <div class="test-quote"><i class="fas fa-quote-right"></i></div>
+            <p class="test-text">والله شغل ما شفت مثله بالرمادي! السقف الجبسي اللي نفذوه بغرفة ضيوفنا طلع أحسن من صور الإنترنت. الدقة بالتنفيذ والتزامهم بالموعد خلاني أنصح كل أهل الحي يتعاملون معاهم.</p>
+            <div class="test-stars">★★★★★</div>
+            <div class="test-author">
+              <div class="test-avatar">أ</div>
+              <div>
+                <strong>أحمد الدليمي</strong>
+                <span>فيلا — الرمادي، الأنبار</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card" id="testimonial2">
+            <div class="test-quote"><i class="fas fa-quote-right"></i></div>
+            <p class="test-text">ما توقعت الإضاءة المخفية تغير شكل البيت هيج تغيير! المجلس صار له طابع فاخر ما يصدق. الفريق شغلتهم نظيفة ومنظمة وما تركوا ورهم أي فوضى. شكراً جزيل على هالإبداع.</p>
+            <div class="test-stars">★★★★★</div>
+            <div class="test-author">
+              <div class="test-avatar">م</div>
+              <div>
+                <strong>محمد العبيدي</strong>
+                <span>دار سكنية — الرمادي، الأنبار</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card" id="testimonial3">
+            <div class="test-quote"><i class="fas fa-quote-right"></i></div>
+            <p class="test-text">النقوش الجبسية بغرفة نومنا ما لها مثيل! فن حقيقي وتفصيل دقيق بكل زاوية. الفريق استمع لكل طلباتنا ونفذها بإتقان عالي. كل زبون يزورنا ينبهر بالديكور ويسأل عن اسم الشركة.</p>
+            <div class="test-stars">★★★★★</div>
+            <div class="test-author">
+              <div class="test-avatar">ه</div>
+              <div>
+                <strong>هيثم الفهداوي</strong>
+                <span>شقة فاخرة — الفلوجة، الأنبار</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card" id="testimonial4">
+            <div class="test-quote"><i class="fas fa-quote-right"></i></div>
+            <p class="test-text">التسليم بالوقت المحدد والجودة فاقت كل توقعاتي. ديكور جدار التلفزيون صار نقطة اهتمام كل من يدخل البيت. هذي المرة الثانية أشتغل معاهم وراح أكمل معاهم بكل مشاريعي القادمة.</p>
+            <div class="test-stars">★★★★★</div>
+            <div class="test-author">
+              <div class="test-avatar">س</div>
+              <div>
+                <strong>سامر الجميلي</strong>
+                <span>بيت — هيت، الأنبار</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="test-controls">
+          <button class="test-btn" id="testPrev" aria-label="السابق"><i class="fas fa-chevron-right"></i></button>
+          <div class="test-dots" id="testDots">
+            <span class="test-dot active" data-index="0"></span>
+            <span class="test-dot" data-index="1"></span>
+            <span class="test-dot" data-index="2"></span>
+            <span class="test-dot" data-index="3"></span>
+          </div>
+          <button class="test-btn" id="testNext" aria-label="التالي"><i class="fas fa-chevron-left"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-tag">✦ تواصل معنا</div>
+        <h2 class="section-title">ابدأ مشروعك<br /><span class="gold">اليوم</span></h2>
+        <p class="section-desc">نحن هنا لتحويل حلمك إلى واقع فاخر — تواصل معنا الآن للحصول على استشارة مجانية</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal-right">
+          <div class="contact-info-cards">
+            <div class="contact-card" id="contactWhatsapp">
+              <div class="contact-card-icon whatsapp">
+                <i class="fab fa-whatsapp"></i>
+              </div>
+              <div class="contact-card-content">
+                <h4>واتساب</h4>
+                <a href="https://wa.me/9647813467477" target="_blank">+964 781 346 7477</a>
+              </div>
+            </div>
+            <div class="contact-card" id="contactPhone">
+              <div class="contact-card-icon phone">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div class="contact-card-content">
+                <h4>رقم الهاتف</h4>
+                <a href="tel:+9647813467477">+964 781 346 7477</a>
+              </div>
+            </div>
+            <div class="contact-card" id="contactInstagram">
+              <div class="contact-card-icon instagram">
+                <i class="fab fa-instagram"></i>
+              </div>
+              <div class="contact-card-content">
+                <h4>إنستغرام</h4>
+                <a href="https://www.instagram.com/spot5m?igsh=MXUxYjFodjc0cHNjag%3D%3D&utm_source=qr" target="_blank">@spot5m</a>
+              </div>
+            </div>
+          </div>
+          <div class="contact-map reveal-up">
+            <div class="map-placeholder" id="mapPlaceholder">
+              <i class="fas fa-map-marker-alt"></i>
+              <h4>موقعنا</h4>
+              <p>الرمادي — محافظة الأنبار، العراق</p>
+              <a href="https://maps.google.com/maps?q=الرمادي+الأنبار+العراق" target="_blank" class="btn btn-gold btn-sm">عرض على الخريطة</a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrapper reveal-left">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="formName">الاسم الكريم</label>
+              <input type="text" id="formName" name="name" placeholder="أدخل اسمك" required />
+            </div>
+            <div class="form-group">
+              <label for="formPhone">رقم الجوال</label>
+              <input type="tel" id="formPhone" name="phone" placeholder="+966 5X XXX XXXX" required />
+            </div>
+            <div class="form-group">
+              <label for="formCity">المدينة</label>
+              <select id="formCity" name="city">
+                <option value="">اختر مدينتك</option>
+                <optgroup label="محافظة الأنبار">
+                  <option value="ramadi">الرمادي</option>
+                  <option value="fallujah">الفلوجة</option>
+                  <option value="hit">هيت</option>
+                  <option value="haditha">حديثة</option>
+                  <option value="qaim">القائم</option>
+                  <option value="rutba">الرطبة</option>
+                  <option value="anah">عانة</option>
+                  <option value="rawah">راوة</option>
+                  <option value="karma">الكرمة</option>
+                  <option value="amiriyat">الأميرية</option>
+                </optgroup>
+                <optgroup label="بغداد والمناطق المجاورة">
+                  <option value="baghdad">بغداد</option>
+                  <option value="abughraib">أبو غريب</option>
+                  <option value="mahmudiyah">المحمودية</option>
+                  <option value="taji">التاجي</option>
+                  <option value="mada'in">المدائن</option>
+                  <option value="latifiya">اللطيفية</option>
+                  <option value="yusufiya">اليوسفية</option>
+                  <option value="nahrawan">النهروان</option>
+                </optgroup>
+                <optgroup label="محافظات أخرى">
+                  <option value="karbala">كربلاء</option>
+                  <option value="najaf">النجف</option>
+                  <option value="babylon">بابل</option>
+                  <option value="other">أخرى</option>
+                </optgroup>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="formService">الخدمة المطلوبة</label>
+              <select id="formService" name="service">
+                <option value="">اختر الخدمة</option>
+                <option value="ceiling">سقف جبس بورد</option>
+                <option value="led">إضاءة LED مخفية</option>
+                <option value="royal">نقوش ملكية</option>
+                <option value="tv">ديكور جدار TV</option>
+                <option value="interior">تصميم داخلي كامل</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label for="formMessage">رسالتك</label>
+              <textarea id="formMessage" name="message" rows="4" placeholder="أخبرنا عن مشروعك وما تريد تحقيقه..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold full-width" id="formSubmitBtn">
+              <i class="fas fa-paper-plane"></i>
+              إرسال الرسالة
+            </button>
+            <div class="form-success" id="formSuccess">
+              <i class="fas fa-check-circle"></i>
+              شكراً! تم إرسال رسالتك بنجاح. سنتواصل معك قريباً.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <svg class="brand-logo-svg footer-brand-svg" viewBox="0 0 180 52" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="أصالة">
+                <g opacity="0.9">
+                  <path d="M8 26 L2 20 L8 14" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="2" cy="20" r="1.5" fill="#C9A84C"/>
+                  <path d="M14 26 L8 20 L14 14" stroke="#C9A84C" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+                </g>
+                <text x="90" y="32" text-anchor="middle" font-family="Amiri, serif" font-size="26" font-weight="700" letter-spacing="2" fill="url(#brandGradF)">أصالة</text>
+                <g opacity="0.9">
+                  <path d="M172 26 L178 20 L172 14" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="178" cy="20" r="1.5" fill="#C9A84C"/>
+                  <path d="M166 26 L172 20 L166 14" stroke="#C9A84C" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+                </g>
+                <text x="90" y="46" text-anchor="middle" font-family="Tajawal, sans-serif" font-size="8" font-weight="400" letter-spacing="4" fill="#C9A84C" opacity="0.75">لمسات ملكية فاخرة</text>
+                <line x1="22" y1="37" x2="58" y2="37" stroke="#C9A84C" stroke-width="0.5" opacity="0.4"/>
+                <line x1="122" y1="37" x2="158" y2="37" stroke="#C9A84C" stroke-width="0.5" opacity="0.4"/>
+                <defs>
+                  <linearGradient id="brandGradF" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#E8C97A"/>
+                    <stop offset="50%" stop-color="#C9A84C"/>
+                    <stop offset="100%" stop-color="#A67C28"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <p class="footer-desc">نحوّل مساحتك إلى تحفة فنية بأيدي خبراء متخصصين في الجبس بورد، الإضاءة المخفية، والنقوش الملكية الفريدة.</p>
+            <div class="footer-social">
+              <a href="https://wa.me/9647813467477" target="_blank" class="social-link" aria-label="واتساب"><i class="fab fa-whatsapp"></i></a>
+              <a href="https://www.instagram.com/spot5m?igsh=MXUxYjFodjc0cHNjag%3D%3D&utm_source=qr" target="_blank" class="social-link" aria-label="إنستغرام"><i class="fab fa-instagram"></i></a>
+              <a href="https://twitter.com" target="_blank" class="social-link" aria-label="تويتر"><i class="fab fa-x-twitter"></i></a>
+              <a href="https://snapchat.com" target="_blank" class="social-link" aria-label="سناب شات"><i class="fab fa-snapchat"></i></a>
+            </div>
+          </div>
+          <div class="footer-links-col">
+            <h4 class="footer-col-title">روابط سريعة</h4>
+            <ul class="footer-links">
+              <li><a href="#home">الرئيسية</a></li>
+              <li><a href="#about">من نحن</a></li>
+              <li><a href="#services">خدماتنا</a></li>
+              <li><a href="#portfolio">معرض الأعمال</a></li>
+              <li><a href="#testimonials">آراء العملاء</a></li>
+              <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+          </div>
+          <div class="footer-links-col">
+            <h4 class="footer-col-title">خدماتنا</h4>
+            <ul class="footer-links">
+              <li><a href="#services">سقوف جبس بورد</a></li>
+              <li><a href="#services">إضاءة LED مخفية</a></li>
+              <li><a href="#services">نقوش ملكية</a></li>
+              <li><a href="#services">تصاميم داخلية</a></li>
+              <li><a href="#services">ديكورات TV</a></li>
+              <li><a href="#services">تصميم وتنفيذ كامل</a></li>
+            </ul>
+          </div>
+          <div class="footer-contact-col">
+            <h4 class="footer-col-title">تواصل معنا</h4>
+            <ul class="footer-contact-list">
+              <li><i class="fas fa-phone"></i><a href="tel:+9647813467477">+964 781 346 7477</a></li>
+              <li><i class="fab fa-whatsapp"></i><a href="https://wa.me/9647813467477" target="_blank">واتساب مباشر</a></li>
+              <li><i class="fab fa-instagram"></i><a href="https://www.instagram.com/spot5m?igsh=MXUxYjFodjc0cHNjag%3D%3D&utm_source=qr" target="_blank">@spot5m</a></li>
+              <li><i class="fas fa-map-marker-alt"></i><span>الرمادي، محافظة الأنبار، العراق</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 أصالة — جميع الحقوق محفوظة | صُمِّم بـ <span class="gold">❤</span> واحتراف</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== FLOATING WHATSAPP ===== -->
+  <a href="https://wa.me/9647813467477?text=مرحباً، أريد الاستفسار عن خدماتكم" class="whatsapp-float" id="whatsappFloat" target="_blank" aria-label="تواصل عبر واتساب">
+    <i class="fab fa-whatsapp"></i>
+    <span class="wf-tooltip">تواصل معنا</span>
+    <div class="wf-pulse"></div>
+  </a>
+
+  <!-- ===== SCROLL TO TOP ===== -->
+  <button class="scroll-top scroll-top-right" id="scrollTop" aria-label="العودة للأعلى">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- ===== LIGHTBOX MODAL ===== -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-container">
+      <button class="lb-close" id="lbClose" aria-label="إغلاق"><i class="fas fa-times"></i></button>
+      <button class="lb-prev" id="lbPrev" aria-label="السابق"><i class="fas fa-chevron-right"></i></button>
+      <div class="lb-img-wrapper">
+        <img src="" alt="" id="lbImg" />
+        <div class="lb-info" id="lbInfo"></div>
+      </div>
+      <button class="lb-next" id="lbNext" aria-label="التالي"><i class="fas fa-chevron-left"></i></button>
+    </div>
+  </div>
+
+  <!-- ===== PAGE LOADER ===== -->
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-content">
+      <div class="loader-logo">
+        <svg viewBox="0 0 140 44" fill="none" xmlns="http://www.w3.org/2000/svg" width="140" height="44">
+          <g opacity="0.9">
+            <path d="M6 22 L2 18 L6 14" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="2" cy="18" r="1.2" fill="#C9A84C"/>
+          </g>
+          <text x="70" y="27" text-anchor="middle" font-family="Amiri, serif" font-size="22" font-weight="700" letter-spacing="2" fill="url(#loaderGrad)">أصالة</text>
+          <g opacity="0.9">
+            <path d="M134 22 L138 18 L134 14" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="138" cy="18" r="1.2" fill="#C9A84C"/>
+          </g>
+          <defs>
+            <linearGradient id="loaderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#E8C97A"/>
+              <stop offset="50%" stop-color="#C9A84C"/>
+              <stop offset="100%" stop-color="#A67C28"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <span class="loader-text">جاري التحميل...</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
